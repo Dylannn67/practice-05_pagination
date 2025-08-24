@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(138, 221, 175);
+}
+
+.pagination{
+    text-align: center;
+}
+
+.pagination a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px 16px;
+    display:inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: white;
+}
+
+.pagination a.active{
+    border: 2px solid black;
+}
+
+.pagination a:hover:not(.active){
+    background-color:rgb(219, 219, 219);
+}
